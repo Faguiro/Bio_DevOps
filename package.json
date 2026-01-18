@@ -1,0 +1,25 @@
+{
+  "name": "bio-portfolio",
+  "version": "1.0.0",
+  "description": "Portfólio de Fabiano Guimarães da Rocha",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node build.js",
+    "serve": "npm run build && npm start"
+  },
+  "keywords": ["portfolio", "developer", "devops"],
+  "author": "Fabiano Guimarães da Rocha",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "terser": "^5.26.0",
+    "cssnano": "^6.0.2",
+    "postcss": "^8.4.32"
+  }
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fabiano Guimarães da Rocha | Especialista em Automação & DevOps</title>
+    <meta name="description" content="Portfólio de Fabiano Guimarães da Rocha, Desenvolvedor Python e JavaScript Pleno, especialista em Automação, DevOps e APIs.">
+    <meta name="keywords" content="Python, JavaScript, DevOps, Automação, API, Portfolio, Desenvolvedor">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Portfólio de Desenvolvedor Especialista">
+    <meta property="og:description" content="Soluções em Automação, DevOps e APIs robustas.">
+    
+    <!-- Twitter -->
+    <meta name="twitter:title" content="Portfólio de Desenvolvedor Especialista">
+    <meta name="twitter:description" content="Soluções em Automação, DevOps e APIs robustas.">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+    <script>
+        // Save Chart class to window to avoid conflicts
+        const ChartJS = window.Chart;
+    </script>
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #0ea5e9; /* sky-500 */
+            --secondary-color: #0f172a; /* slate-900 */
+            --accent-color: #22d3ee; /* cyan-400 */
+            --text-main: #f8fafc; /* slate-50 */
+            --text-muted: #94a3b8; /* slate-400 */
+            --bg-card: #1e293b; /* slate-800 */
+        }
+    }
+
+    @layer base {
+        body {
+            @apply bg-[var(--secondary-color)] text-[var(--text-main)] font-sans antialiased;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            @apply font-bold tracking-tight;
+        }
+    }
+
+    @layer components {
+        .btn {
+            @apply inline-flex items-center justify-center px-6 py-3 rounded-lg font-medium transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[var(--primary-color)] disabled:opacity-50 disabled:cursor-not-allowed;
+        }
+        .btn-primary {
+            @apply bg-[var(--primary-color)] text-white hover:bg-sky-600 focus:ring-sky-500;
+        }
+        .btn-outline {
+            @apply border border-[var(--primary-color)] text-[var(--primary-color)] hover:bg-[var(--primary-color)] hover:text-white;
+        }
+        .card {
+            @apply bg-[var(--bg-card)] rounded-xl p-6 shadow-lg border border-slate-700/50 hover:border-sky-500/30 transition-all duration-300;
+        }
+        .section-padding {
+            @apply py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <!-- Utilities and Components -->
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/Skills.js"></script>
+    <script type="text/babel" src="components/Services.js"></script>
+    <script type="text/babel" src="components/Projects.js"></script>
+    <script type="text/babel" src="components/Contact.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    
+    <!-- Main App -->
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>

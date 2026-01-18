@@ -1,0 +1,10 @@
+# Render.com Deploy Configuration
+runtime = "node"
+nodeVersion = "18"
+
+[scripts]
+build = "npm run build"
+start = "npm start"
+
+[envVars]
+NODE_ENV = "production"
